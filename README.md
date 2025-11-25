@@ -99,7 +99,7 @@ Follow these steps to set up and run the project locally. You will need Java (JD
 
 **1. Clone the Repository:**
     ```bash
-    git clone https://github.com/Imbasava/Deliver-While-You-Commute.git
+    git clone https://github.com/DarshanBhovi/Deliver-While-You-Commute.git
     cd Deliver-While-You-Commute
     ```
 
@@ -177,6 +177,6 @@ Follow these steps to set up and run the project locally. You will need Java (JD
 
 ## Contact
 For any questions or support, please contact:
-- Basavaraj
-- bbasavarajnayak64@gmail.com
--  Repository Link: https://github.com/Imbasava/Deliver-While-You-Commute
+- Darshan Bhovi
+- darshanbhovi1@gmail.com
+-  Repository Link: https://github.com/DarshanBhovi/Deliver-While-You-Commute
